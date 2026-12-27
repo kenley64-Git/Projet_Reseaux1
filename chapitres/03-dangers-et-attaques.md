@@ -1,6 +1,6 @@
 Chapitre 3 dangers-et-attaques
 
-Les faux réseaux Wi-Fi (attaque Evil Twin dans un lieu public)
+3.1 Les faux réseaux Wi-Fi (attaque Evil Twin dans un lieu public)
 
 Principe de l'attaque
 
