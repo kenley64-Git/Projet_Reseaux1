@@ -12,13 +12,10 @@ Cependant, le WPA2 a encore une petite faiblesse quand on l'utilise dans un lieu
 
 C'est pour régler ce problème que le nouveau système *WPA3* a été créé. Le WPA3 apporte deux grandes améliorations très utiles pour les réseaux publics :
 
-- *Une protection individuelle pour chaque appareil :* Même si le Wi-Fi d'un café ou d'une bibliothèque est ouvert sans mot de passe ou avec un code partagé par tout le monde, le WPA3 chiffre séparément la connexion de chaque téléphone ou laptop. Ainsi, votre voisin de table ne peut pas lire vos messages ni voir ce que vous faites sur Internet.
-
-- *Un blocage contre les pirates qui devinent les mots de passe :* Si quelqu'un essaie de deviner le mot de passe du routeur avec un logiciel automatique, le WPA3 bloque les essais après quelques tentatives ratées, ce qui rend le piratage presque impossible.
+* *Une protection individuelle pour chaque appareil :* Même si le Wi-Fi d'un café ou d'une bibliothèque est ouvert sans mot de passe ou avec un code partagé par tout le monde, le WPA3 chiffre séparément la connexion de chaque téléphone ou laptop. Ainsi, votre voisin de table ne peut pas lire vos messages ni voir ce que vous faites sur Internet.
+* *Un blocage contre les pirates qui devinent les mots de passe :* Si quelqu'un essaie de deviner le mot de passe du routeur avec un logiciel automatique, le WPA3 bloque les essais après quelques tentatives ratées, ce qui rend le piratage presque impossible.
 
 
 
 En Haïti, la majorité des routeurs vendus sur le marché utilisent encore le WPA2, tandis que les appareils plus récents commencent à proposer le WPA3. Pour bien protéger un réseau aujourd'hui, il faut donc toujours choisir au minimum le *WPA2 (avec AES)* ou le *WPA3* dans les réglages du routeur, et ne plus jamais laisser un réseau en WEP ou totalement ouvert sans protection
-
-
 
