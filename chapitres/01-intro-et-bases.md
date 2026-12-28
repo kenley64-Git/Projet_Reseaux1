@@ -54,9 +54,52 @@ Le point très important à retenir, c'est que les ondes radio ne s'arrêtent pa
 
 C'est là que l'on voit la grande différence entre un **réseau Wi-Fi privé** et un **réseau Wi-Fi public** :
 
-- **Le réseau Wi-Fi privé (à la maison ou au bureau) :** Il est protégé par un mot de passe secret que seuls les membres de la famille ou les employés connaissent. Le propriétaire du réseau sait exactement quels appareils sont connectés. Les données qui passent dans l'air sont chiffrées avec une clé privée, ce qui empêche un voisin ou un passant dans la rue de lire ce que vous faites sur Internet.
+* **Le réseau Wi-Fi privé (à la maison ou au bureau) :** Il est protégé par un mot de passe secret que seuls les membres de la famille ou les employés connaissent. Le propriétaire du réseau sait exactement quels appareils sont connectés. Les données qui passent dans l'air sont chiffrées avec une clé privée, ce qui empêche un voisin ou un passant dans la rue de lire ce que vous faites sur Internet.
+* **Le réseau Wi-Fi public (dans un bar, un restaurant, un hôtel ou une université) :** Il est ouvert à tout le monde pour permettre aux clients ou aux étudiants de se connecter vite. Soit il n'y a pas de mot de passe, soit le même mot de passe est écrit sur un mur pour tout le monde. Comme des dizaines d'inconnus partagent le même point d'accès en même temps, vos données passent au milieu d'appareils que vous ne connaissez pas. Si le gérant du lieu n'a pas activé de protections spéciales, un pirate connecté au même Wi-Fi peut voir votre appareil sur le réseau et essayer d'intercepter vos messages.
 
-- **Le réseau Wi-Fi public (dans un bar, un restaurant, un hôtel ou une université) :** Il est ouvert à tout le monde pour permettre aux clients ou aux étudiants de se connecter vite. Soit il n'y a pas de mot de passe, soit le même mot de passe est écrit sur un mur pour tout le monde. Comme des dizaines d'inconnus partagent le même point d'accès en même temps, vos données passent au milieu d'appareils que vous ne connaissez pas. Si le gérant du lieu n'a pas activé de protections spéciales, un pirate connecté au même Wi-Fi peut voir votre appareil sur le réseau et essayer d'intercepter vos messages.
+
+
+## 1.3. Liste des abréviations utilisées dans ce travail
+
+
+
+Pour faciliter la lecture de ce document, le tableau ci-dessous présente la signification des principaux sigles et termes techniques employés tout au long des chapitres :
+
+
+
+| Abréviation | Signification (Anglais / Français) | Explication |
+
+| :--- | :--- | :--- |
+
+| **AES** | *Advanced Encryption Standard* (Standard de chiffrement avancé) | Méthode très solide utilisée pour brouiller les données sur un réseau Wi-Fi moderne. |
+
+| **AP** | *Access Point* (Point d'accès) | Boîtier ou antenne qui diffuse le signal Wi-Fi pour connecter les appareils sans fil. |
+
+| **DHCP** | *Dynamic Host Configuration Protocol* (Protocole de configuration dynamique des hôtes) | Service du routeur qui donne automatiquement une adresse IP à chaque appareil qui se connecte. |
+
+| **DNS** | *Domain Name System* (Système de noms de domaine) | Annuaire d'Internet qui transforme le nom d'un site (ex. `google.com`) en adresse IP. |
+
+| **HTTPS** | *HyperText Transfer Protocol Secure* (Protocole de transfert hypertexte sécurisé) | Version protégée du web (avec le petit cadenas) qui chiffre les échanges entre le navigateur et le site. |
+
+| **IP** | *Internet Protocol* (Protocole Internet) | Numéro unique donné à chaque appareil connecté pour qu'il puisse envoyer et recevoir des données sur le réseau. |
+
+| **LAN** | *Local Area Network* (Réseau local) | Réseau informatique limité à un espace précis, comme une maison, un bureau ou une salle de classe. |
+
+| **MAC** | *Media Access Control* (Contrôle d'accès au support) | Identifiant matériel unique gravé dans la carte réseau de chaque téléphone ou ordinateur. |
+
+| **MITM** | *Man-in-the-Middle* (Attaque de l'homme du milieu) | Technique où un pirate se place discrètement entre votre appareil et le routeur pour lire ou modifier vos messages. |
+
+| **SSID** | *Service Set Identifier* (Identifiant de l'ensemble de services) | Nom public d'un réseau Wi-Fi qui s'affiche sur l'écran de votre téléphone lors de la recherche. |
+
+| **VPN** | *Virtual Private Network* (Réseau privé virtuel) | Application qui crée un tunnel chiffré pour protéger vos données lorsque vous utilisez un Wi-Fi public. |
+
+| **WEP** | *Wired Equivalent Privacy* (Confidentialité équivalente au filaire) | Très ancien système de sécurité Wi-Fi, aujourd'hui dépassé et facile à pirater. |
+
+| **Wi-Fi** | *Wireless Fidelity* (Fidélité sans fil) | Technologie permettant de relier des appareils à Internet sans câble grâce aux ondes radio. |
+
+| **WLAN** | *Wireless Local Area Network* (Réseau local sans fil) | Réseau local qui utilise les ondes radio (Wi-Fi) au lieu des câbles Ethernet. |
+
+| **WPA2 / WPA3** | *Wi-Fi Protected Access 2 / 3* (Accès Wi-Fi protégé 2 / 3) | Systèmes actuels et recommandés pour sécuriser l'accès et le chiffrement des réseaux Wi-Fi. |
 
 
 
