@@ -70,37 +70,37 @@ Pour répondre à notre question de départ, la protection sur un Wi-Fi public r
 
 
 
-2. Cisco Systems. (2023). Enterprise Mobility 8.5 Design Guide : Wireless LAN Security. Cisco Press.
+1. Cisco Systems. (2023). Enterprise Mobility 8.5 Design Guide : Wireless LAN Security. Cisco Press.
 
 
 
-3. Federal Trade Commission (FTC). (2022). Are Public Wi-Fi Networks Safe ? What You Need To Know. Consumer Advice.
+1. Federal Trade Commission (FTC). (2022). Are Public Wi-Fi Networks Safe ? What You Need To Know. Consumer Advice.
 
 
 
-4. Gast, M. S. (2013). 802.11ac : A Survival Guide : Wi-Fi at Gigabit and Beyond. O'Reilly Media.
+1. Gast, M. S. (2013). 802.11ac : A Survival Guide : Wi-Fi at Gigabit and Beyond. O'Reilly Media.
 
 
 
-5. Institute of Electrical and Electronics Engineers (IEEE). (2020). IEEE Standard for Information Technology—Telecommunications and Information Exchange between Systems Local and Metropolitan Area Networks—Specific Requirements - Part 11 : Wireless LAN Medium Access Control (MAC) and Physical Layer (PHY) Specifications (IEEE Std 802.11-2020).
+1. Institute of Electrical and Electronics Engineers (IEEE). (2020). IEEE Standard for Information Technology—Telecommunications and Information Exchange between Systems Local and Metropolitan Area Networks—Specific Requirements - Part 11 : Wireless LAN Medium Access Control (MAC) and Physical Layer (PHY) Specifications (IEEE Std 802.11-2020).
 
 
 
-6. Kurose, J. F., & Ross, K. W. (2021). Computer Networking : A Top-Down Approach (8th ed.). Pearson.
+1. Kurose, J. F., & Ross, K. W. (2021). Computer Networking : A Top-Down Approach (8th ed.). Pearson.
 
 
 
-7. National Institute of Standards and Technology (NIST). (2020). Guidelines for Securing Wireless Local Area Networks (WLANs) (NIST Special Publication 800-153). U.S. Department of Commerce.
+1. National Institute of Standards and Technology (NIST). (2020). Guidelines for Securing Wireless Local Area Networks (WLANs) (NIST Special Publication 800-153). U.S. Department of Commerce.
 
 
 
-8. Stallings, W. (2017). Cryptography and Network Security : Principles and Practice (7th ed.). Pearson.
+1. Stallings, W. (2017). Cryptography and Network Security : Principles and Practice (7th ed.). Pearson.
 
 
 
-9. Tanenbaum, A. S., Feamster, N., & Wetherall, D. J. (2021). Computer Networks (6th ed.). Pearson.
+1. Tanenbaum, A. S., Feamster, N., & Wetherall, D. J. (2021). Computer Networks (6th ed.). Pearson.
 
 
 
-10. Wi-Fi Alliance. (2022). Wi-Fi CERTIFIED WPA3 Security : Highlights and Technical Overview. Wi-Fi Alliance Publications.
+1. Wi-Fi Alliance. (2022). Wi-Fi CERTIFIED WPA3 Security : Highlights and Technical Overview. Wi-Fi Alliance Publications. 
 
