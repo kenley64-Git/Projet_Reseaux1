@@ -1,3 +1,26 @@
+ feat-benz
+## 2.2. Les systèmes modernes WPA2 et WPA3 et pourquoi ils protègent mieux
+
+
+
+Pour corriger les graves défauts de l'ancien système WEP, les spécialistes ont créé des protections beaucoup plus solides : d'abord le *WPA, puis le **WPA2* (Wi-Fi Protected Access 2), qui est aujourd'hui le système le plus utilisé sur les routeurs modernes dans les maisons, les entreprises et les universités. Contrairement au WEP qui répétait ses codes très vite, le WPA2 utilise une méthode de brouillage très forte appelée *AES* (Advanced Encryption Standard). Avec le WPA2 et un bon mot de passe long, un pirate assis à côté ne peut pas deviner la clé en écoutant simplement le réseau pendant quelques minutes.
+
+
+
+Cependant, le WPA2 a encore une petite faiblesse quand on l'utilise dans un lieu public : si tout le monde connaît le même mot de passe (par exemple quand le code est écrit sur un mur dans un restaurant ou un hôtel), un pirate qui a ce code peut quand même essayer d'espionner les autres personnes connectées sur le même Wi-Fi. De plus, si le mot de passe choisi par le propriétaire est trop simple, comme « 12345678 » ou le nom du restaurant, un pirate peut le trouver facilement avec un programme qui teste des milliers de mots de passe à la seconde.
+
+
+
+C'est pour régler ce problème que le nouveau système *WPA3* a été créé. Le WPA3 apporte deux grandes améliorations très utiles pour les réseaux publics :
+
+* *Une protection individuelle pour chaque appareil :* Même si le Wi-Fi d'un café ou d'une bibliothèque est ouvert sans mot de passe ou avec un code partagé par tout le monde, le WPA3 chiffre séparément la connexion de chaque téléphone ou laptop. Ainsi, votre voisin de table ne peut pas lire vos messages ni voir ce que vous faites sur Internet.
+* *Un blocage contre les pirates qui devinent les mots de passe :* Si quelqu'un essaie de deviner le mot de passe du routeur avec un logiciel automatique, le WPA3 bloque les essais après quelques tentatives ratées, ce qui rend le piratage presque impossible.
+
+
+
+En Haïti, la majorité des routeurs vendus sur le marché utilisent encore le WPA2, tandis que les appareils plus récents commencent à proposer le WPA3. Pour bien protéger un réseau aujourd'hui, il faut donc toujours choisir au minimum le *WPA2 (avec AES)* ou le *WPA3* dans les réglages du routeur, et ne plus jamais laisser un réseau en WEP ou totalement ouvert sans protection
+
+
 
 # Chapitre 2 : Les anciens et nouveaux systèmes de protection Wi-Fi
 
@@ -12,3 +35,4 @@ Au début, tout le monde pensait que c'était assez solide pour protéger une ma
 Concrètement, ça veut dire qu'un pirate assis près d'un Wi-Fi protégé par WEP a besoin de seulement quelques minutes pour trouver le mot de passe. Avec des programmes gratuits sur Internet, il lui suffit d'écouter ce qui passe sur le réseau pendant deux ou trois minutes pour deviner le code du Wi-Fi, même si le mot de passe est long. Dès qu'il a le code, le pirate peut utiliser Internet gratuitement, ralentir la connexion des autres et voir tout ce qu'ils envoient.
 
 En Haïti, on trouve encore parfois de vieux routeurs mal réglés dans certains petits commerces, cybercafés ou maisons qui utilisent encore ce vieux système WEP parce que personne n'a fait la mise à jour. Garder le WEP aujourd'hui, c'est presque comme laisser sa porte ouverte : on croit que le réseau est protégé par un mot de passe, alors qu'il n'y a plus aucune vraie sécurité. C'est pour cela qu'il ne faut plus jamais utiliser le WEP
+ main
