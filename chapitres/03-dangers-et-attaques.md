@@ -27,3 +27,14 @@ Pour faire cela, le pirate utilise un logiciel gratuit d'analyse réseau (comme 
 - **Les informations sur les appareils :** Le pirate voit la liste de tous les téléphones et laptops connectés au même Wi-Fi, avec leur adresse IP et leur adresse MAC.
 
 Le plus grand danger du Sniffing, c'est qu'il est **totalement invisible** pour la victime : la connexion Internet continue de marcher normalement, sans aucune coupure, pendant que le pirate enregistre les données en silence.
+
+## 3.3. L'attaque de l'homme du milieu (Man-in-the-Middle / MITM)
+
+Alors que le Sniffing consiste seulement à écouter passivement, l'attaque de l'**homme du milieu** (*Man-in-the-Middle* ou **MITM**) va beaucoup plus loin : le pirate se place activement entre votre appareil et le routeur Wi-Fi du lieu public. Votre téléphone croit parler directement au routeur, et le routeur croit parler directement à votre téléphone, mais en réalité toutes vos communications passent d'abord par l'ordinateur du pirate.
+
+Sur un Wi-Fi public où les appareils ne sont pas isolés les uns des autres, le pirate utilise souvent une technique appelée **ARP Spoofing** pour tromper les appareils connectés et détourner tout le trafic vers lui. Une fois au milieu de la connexion, il peut :
+- **Lire vos échanges privés** en temps réel.
+- **Modifier le contenu d'une page web** avant qu'elle ne s'affiche sur votre écran (par exemple pour vous rediriger vers une fausse page de connexion Facebook ou bancaire).
+- **Voler vos sessions actives** pour entrer dans vos comptes sans même avoir besoin de connaître votre mot de passe.
+
+Cette attaque montre pourquoi il ne faut jamais faire confiance à un réseau Wi-Fi public par défaut, et pourquoi l'utilisation d'un **VPN** et du protocole **HTTPS** est indispensable pour empêcher le pirate de lire ou de modifier les données interceptées.
