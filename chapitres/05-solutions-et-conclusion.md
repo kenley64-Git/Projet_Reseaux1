@@ -22,7 +22,7 @@ Enfin, la règle la plus simple reste la prudence : sur un Wi-Fi gratuit ouvert 
 
 
 
-5.2. Ce que doivent faire les propriétaires de lieux publics
+## 5.2. Ce que doivent faire les propriétaires de lieux publics
 
 
 
@@ -30,25 +30,25 @@ La sécurité d'un Wi-Fi public ne dépend pas uniquement des utilisateurs : les
 
 
 
-- Créer un réseau invité séparé :Il ne faut jamais mélanger les clients avec les ordinateurs du bureau, de la caisse ou de l'administration. Le routeur doit diffuser deux réseaux différents : un réseau privé bien caché pour le travail et un réseau invité pour les visiteurs.
+* Créer un réseau invité séparé :Il ne faut jamais mélanger les clients avec les ordinateurs du bureau, de la caisse ou de l'administration. Le routeur doit diffuser deux réseaux différents : un réseau privé bien caché pour le travail et un réseau invité pour les visiteurs.
 
 
 
-- Activer l'isolation des clients (*AP Isolation) :Cette fonction bloque la communication directe entre les téléphones connectés au même Wi-Fi. Ainsi, même si un pirate est connecté au réseau du restaurant, il ne peut pas voir ni attaquer l'ordinateur de son voisin de table.
+* Activer l'isolation des clients (*AP Isolation) :Cette fonction bloque la communication directe entre les téléphones connectés au même Wi-Fi. Ainsi, même si un pirate est connecté au réseau du restaurant, il ne peut pas voir ni attaquer l'ordinateur de son voisin de table.
 
 
 
-- Utiliser WPA2 ou WPA3 avec un bon mot de passe :Il faut supprimer les vieux systèmes comme le WEP, changer le mot de passe du Wi-Fi régulièrement (par exemple chaque semaine ou chaque mois) et ne jamais laisser le mot de passe par défaut écrit sous le boîtier du routeur.
+* Utiliser WPA2 ou WPA3 avec un bon mot de passe :Il faut supprimer les vieux systèmes comme le WEP, changer le mot de passe du Wi-Fi régulièrement (par exemple chaque semaine ou chaque mois) et ne jamais laisser le mot de passe par défaut écrit sous le boîtier du routeur.
 
 
 
-- Mettre à jour le routeur :* Installer les mises à jour du fabricant permet de corriger les failles connues que les pirates utilisent pour entrer dans l'appareil.
+* Mettre à jour le routeur :* Installer les mises à jour du fabricant permet de corriger les failles connues que les pirates utilisent pour entrer dans l'appareil.
 
 
 
 
 
-Conclusion
+# Conclusion
 
 
 
