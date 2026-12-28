@@ -58,7 +58,3 @@ Au terme de ce travail, nous avons vu que les réseaux Wi-Fi publics sont devenu
 
 Pour répondre à notre question de départ, la protection sur un Wi-Fi public repose sur deux efforts complémentaires. D'un côté, les responsables d'établissements doivent séparer leur réseau privé du réseau invité, activer l'isolation des clients et utiliser le chiffrement WPA2 ou WPA3. De l'autre côté, chaque utilisateur doit rester prudent en utilisant un VPN, en vérifiant toujours le cadenas HTTPS sur les sites web et en évitant les opérations bancaires sur un réseau ouvert. C'est en appliquant ces règles simples que chacun pourra profiter d'Internet en toute tranquillité.
 
-
-
-markdown
-
