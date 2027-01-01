@@ -46,6 +46,32 @@ La sécurité d'un Wi-Fi public ne dépend pas uniquement des utilisateurs : les
 
 
 
+## Limites de l'étude et Perspectives d'évolution
+
+
+
+### Limites de l'étude
+
+Bien que ce travail permette d'analyser en détail les menaces sur les réseaux Wi-Fi publics et de valider une architecture isolée sous Cisco Packet Tracer, il présente certaines limites liées au cadre académique du projet :
+
+- **Simulation logicielle :** Les tests d'isolation et de filtrage ont été effectués dans un environnement virtuel (*Cisco Packet Tracer*) plutôt que sur des routeurs et points d'accès physiques réels.
+
+- **Absence de tests de charge :** La maquette simule un nombre restreint d'appareils clients et ne mesure pas l'impact de plusieurs dizaines de connexions simultanées sur la bande passante.
+
+- **Authentification partagée :** La configuration utilise une clé pré-partagée (*WPA2-PSK*), qui protège bien les données contre l'écoute externe mais ne permet pas encore d'attribuer un identifiant unique à chaque utilisateur.
+
+
+
+### Perspectives d'évolution
+
+À partir des résultats obtenus avec la maquette *CK64Tech*, plusieurs améliorations peuvent être envisagées pour déployer cette solution dans un établissement réel en Haïti (université, hôtel ou entreprise) :
+
+- **Authentification individuelle (WPA2 / WPA3-Enterprise) :** Mettre en place un serveur **RADIUS** afin que chaque étudiant ou client se connecte avec son propre identifiant et mot de passe personnel.
+
+- **Découpage avancé en VLANs :** Utiliser des commutateurs administrables et des sous-réseaux virtuels (**VLAN**) pour séparer encore plus finement les invités, le personnel administratif et les équipements sensibles.
+
+- **Détection active des intrusions (WIDS / WIPS) :** Ajouter un système de surveillance radio capable de détecter et bloquer automatiquement les faux points d'accès (*Evil Twin*) à proximité du bâtiment.
+
 
 
 # Conclusion
@@ -62,43 +88,26 @@ Pour répondre à notre question de départ, la protection sur un Wi-Fi public r
 
 
 
-# &#x20;Bibliographie / Références
-
-1. Agence nationale de la sécurité des systèmes d'information (ANSSI). (2021). Recommandations de sécurité relatives aux réseaux Wi-Fi. Secrétariat général de la défense et de la sécurité nationale.
+## Bibliographie / Références
 
 
+1. Federal Trade Commission (FTC), *Are Public Wi-Fi Networks Safe? What You Need To Know*. Consumer Advice. [En ligne]. Disponible : ftc.gov
 
-2. Cisco Systems. (2023). Enterprise Mobility 8.5 Design Guide : Wireless LAN Security. Cisco Press.
+2. J. F. Kurose et K. W. Ross, *Computer Networking: A Top-Down Approach*, 8e éd. Boston, MA, USA: Pearson, 2021.
 
+3. Institute of Electrical and Electronics Engineers (IEEE), *IEEE Standard for Information Technology—Telecommunications and Information Exchange between Systems - Local and Metropolitan Area Networks—Specific Requirements - Part 11: Wireless LAN Medium Access Control (MAC) and Physical Layer (PHY) Specifications*, IEEE Std 802.11-2020, 2021. [En ligne]. Disponible : ieee.org
 
+4. Wi-Fi Alliance, *Wi-Fi CERTIFIED WPA3™ Security: Highlights and Technical Overview*. Wi-Fi Alliance, 2022. [En ligne]. Disponible : wi-fi.org
 
-3. Federal Trade Commission (FTC). (2022). Are Public Wi-Fi Networks Safe ? What You Need To Know. Consumer Advice.
+5. M. S. Gast, *802.11ac: A Survival Guide: Wi-Fi at Gigabit and Beyond*. Sebastopol, CA, USA: O'Reilly Media, 2013.
 
+6. National Institute of Standards and Technology (NIST), *Guidelines for Securing Wireless Local Area Networks (WLANs)*, NIST Special Publication 800-153, U.S. Department of Commerce, 2012. DOI : 10.6028/NIST.SP.800-153
 
+7. Wireshark Foundation, *Wireshark User's Guide : Capturing Live Network Data (802.11 Wireless)*. Wireshark Documentation. [En ligne]. Disponible : wireshark.org
 
-4. Gast, M. S. (2013). 802.11ac : A Survival Guide : Wi-Fi at Gigabit and Beyond. O'Reilly Media.
+8. Agence nationale de la sécurité des systèmes d'information (ANSSI), *Les Essentiels : Sécurisation des réseaux Wi-Fi*, v1.0. Secrétariat général de la défense et de la sécurité nationale, 2026. [En ligne]. Disponible : cyber.gouv.fr
 
+9. Cisco Systems, *Cisco Wireless Controller Configuration Guide, Release 8.10 : Chapter WLAN Security*. Cisco Technical Documentation, 2022. [En ligne]. Disponible : cisco.com
 
-
-5. Institute of Electrical and Electronics Engineers (IEEE). (2020). IEEE Standard for Information Technology—Telecommunications and Information Exchange between Systems Local and Metropolitan Area Networks—Specific Requirements - Part 11 : Wireless LAN Medium Access Control (MAC) and Physical Layer (PHY) Specifications (IEEE Std 802.11-2020).
-
-
-
-6. Kurose, J. F., & Ross, K. W. (2021). Computer Networking : A Top-Down Approach (8th ed.). Pearson.
-
-
-
-7. National Institute of Standards and Technology (NIST). (2020). Guidelines for Securing Wireless Local Area Networks (WLANs) (NIST Special Publication 800-153). U.S. Department of Commerce.
-
-
-
-8. Stallings, W. (2017). Cryptography and Network Security : Principles and Practice (7th ed.). Pearson.
-
-
-
-9. Tanenbaum, A. S., Feamster, N., & Wetherall, D. J. (2021). Computer Networks (6th ed.). Pearson.
-
-
-
-10. Wi-Fi Alliance. (2022). Wi-Fi CERTIFIED WPA3 Security : Highlights and Technical Overview. Wi-Fi Alliance Publications.
+10. Cisco Networking Academy, *Cisco Packet Tracer : Documentation et ressources de simulation réseau*. Cisco Systems. [En ligne]. Disponible : netacad.com
 
