@@ -34,7 +34,7 @@ La sécurité d'un Wi-Fi public ne dépend pas uniquement des utilisateurs : les
 
 
 
-* Activer l'isolation des clients (*AP Isolation) :Cette fonction bloque la communication directe entre les téléphones connectés au même Wi-Fi. Ainsi, même si un pirate est connecté au réseau du restaurant, il ne peut pas voir ni attaquer l'ordinateur de son voisin de table.
+* Activer l'isolation des clients (AP Isolation) :Cette fonction bloque la communication directe entre les téléphones connectés au même Wi-Fi. Ainsi, même si un pirate est connecté au réseau du restaurant, il ne peut pas voir ni attaquer l'ordinateur de son voisin de table.
 
 
 
